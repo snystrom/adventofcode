@@ -3,8 +3,8 @@ input <- as.integer(readr::read_lines("input.txt"))
 
 mul <- function(x, method = head) {
   Reduce(
-    \(x,y) as.integer(x) * as.integer(y),
-    names(method(sort(table(input)), 3))
+    `*`,
+    as.integer(names(method(sort(table(input)), 3)))
   )
 }
 
